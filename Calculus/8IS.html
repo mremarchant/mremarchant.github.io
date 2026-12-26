@@ -118,7 +118,7 @@
             <h3>Geometric Series</h3>
             <p>One common series that you will encounter is the geometric series, one where there is a constant ratio
                 between successive terms in the core sequence, like \[\sum_{n=1}^{4} 2^n = 2^1 + 2^2 + 2^3 + 2^4 = 2 + 4
-                + 8 + 16 = 30\] It wouldn’t be worthwhile to pursue the infinite series, \(\sum_{n=1}^{\infty} 2^n)\]
+                + 8 + 16 = 30\] It wouldn’t be worthwhile to pursue the infinite series, \(\sum_{n=1}^{\infty} 2^n\)
                 since that clearly goes towards infinity, but finding partial sums of the series might pop up in some
                 real applications. But now consider a series like: \[\sum_{n=1}^{\infty} {1 \over 2^n} = {1\over 2^1} +
                 {1\over 2^2} + … + {1\over 2^n} = {1\over 2} + {1\over 4} + … + {1\over 2^n}\]</p>
@@ -129,7 +129,13 @@
                 \[\sum_{n=1}^{1} {1 \over 2^n} = {1\over 2}\] \[\sum_{n=1}^{2} {1 \over 2^n} = {1\over 2} + {1\over 4} =
                 {3 \over 4} \] \[\sum_{n=1}^{3} {1 \over 2^n} = {1\over 2} + {1\over 4 }+ {1\over 8} = {7 \over 8} \]
                 \[\sum_{n=1}^{4} {1 \over 2^n} = {1\over 2} + {1\over 4 }+ {1\over 8} + {1\over 16} = {15 \over 16} \]
-                which leads to a pattern of \[\sum_{n=1}^{k} {1 \over 2^n} = {2^k - 1\over 2^k}\]
+                which leads to a pattern of \[\sum_{n=1}^{k} {1 \over 2^n} = {2^k - 1\over 2^k} = 1 - {1\over 2^k}\] If
+                we take the limit as our number of terms approaches infinity: \[\lim_{k\to \infty} \sum_{n=1}^{k} {1
+                \over 2^n} = \lim_{k\to \infty} 1 - {1\over 2^k} = 1\] Therefore: \[\sum_{n=1}^{\infty} {1 \over 2^n} =
+                1\] Wow! This does follow some visual logic as well, albeit one where we are justifying an answer we
+                already solved. Imagine a square with sides of length \(1\). If you were to color in half of it, then a
+                fourth of it (or a half of what is remaining), then an either of it (or a half of what is remaining),
+                again and again, it does look like the square would end up full once… infinity steps have passed!
             </p>
 
             <h3>Power Series</h3>
