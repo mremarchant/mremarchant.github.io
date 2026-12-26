@@ -118,13 +118,19 @@
             <h3>Geometric Series</h3>
             <p>One common series that you will encounter is the geometric series, one where there is a constant ratio
                 between successive terms in the core sequence, like \[\sum_{n=1}^{4} 2^n = 2^1 + 2^2 + 2^3 + 2^4 = 2 + 4
-                + 8 + 16 = 30\]. It wouldn’t be worthwhile to pursue the infinite series, \(\sum_{n=1}^{\infty} 2^n)\
+                + 8 + 16 = 30\] It wouldn’t be worthwhile to pursue the infinite series, \(\sum_{n=1}^{\infty} 2^n)\]
                 since that clearly goes towards infinity, but finding partial sums of the series might pop up in some
-                real applications. But now consider a series like: \[\sum_{n=1}^{\infty} {1 \over n} = {1\over 2^1} +
+                real applications. But now consider a series like: \[\sum_{n=1}^{\infty} {1 \over 2^n} = {1\over 2^1} +
                 {1\over 2^2} + … + {1\over 2^n} = {1\over 2} + {1\over 4} + … + {1\over 2^n}\]</p>
             <p>The sequence \(\{{1\over 2^n}\}_{n=1}^{\infty}\) converges since \(\lim_{n\to \infty} {1\over 2^n} = 0 \)
                 so it follows that it should be possible to add all of those values together, even if any term never
-                truly becomes \(0\). </p>
+                truly becomes \(0\).
+                To solve this series, it can be useful to look at the partial sums as \(n\) approaches 0:
+                \[\sum_{n=1}^{1} {1 \over 2^n} = {1\over 2}\] \[\sum_{n=1}^{2} {1 \over 2^n} = {1\over 2} + {1\over 4} =
+                {3 \over 4} \] \[\sum_{n=1}^{3} {1 \over 2^n} = {1\over 2} + {1\over 4 }+ {1\over 8} = {7 \over 8} \]
+                \[\sum_{n=1}^{4} {1 \over 2^n} = {1\over 2} + {1\over 4 }+ {1\over 8} + {1\over 16} = {15 \over 16} \]
+                which leads to a pattern of \[\sum_{n=1}^{k} {1 \over 2^n} = {2^k - 1\over 2^k}\]
+            </p>
 
             <h3>Power Series</h3>
             <p></p>
