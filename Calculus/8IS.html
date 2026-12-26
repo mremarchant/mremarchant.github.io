@@ -122,7 +122,8 @@
                 since that clearly goes towards infinity, but finding partial sums of the series might pop up in some
                 real applications. But now consider a series like: \[\sum_{n=1}^{\infty} {1 \over 2^n} = {1\over 2^1} +
                 {1\over 2^2} + … + {1\over 2^n} = {1\over 2} + {1\over 4} + … + {1\over 2^n}\]</p>
-            <p>The sequence \(\{{1\over 2^n}\}_{n=1}^{\infty}\) converges since \(\lim_{n\to \infty} {1\over 2^n} = 0 \)
+            <p>The sequence \(\{{1\over 2^n}\}_{n=1}^{\infty}\) converges to \(0\) since \(\lim_{n\to \infty} {1\over
+                2^n} = 0 \)
                 so it follows that it should be possible to add all of those values together, even if any term never
                 truly becomes \(0\).
                 To solve this series, it can be useful to look at the partial sums as \(n\) approaches 0:
@@ -137,12 +138,22 @@
                 fourth of it (or a half of what is remaining), then an eigth of it (or a half of what is remaining),
                 again and again, it does look like the square would end up full once… infinity steps have passed!
             </p>
+            <p>Now let’s consider the most generic form of an infinite geometric series: \[\sum_{n=1}^{\infty}
+                ar^{n-1}\] Notice that this uses the exponent \(n-1\) so that \(a\) will be the first term in the
+                sequence instead of \(ar\). As long as \(|r|$<$1\) the sequence will converge to \(0\) and so let’s see
+                    if we can calculate the series. \[\sum_{n=1}^{\infty} ar^{n-1}=ar^{1-1} + ar^{2-1} + ar^{3-1} + … +
+                    ar^{n-1}=a + ar + ar^2 + … + ar^{n-1}\] If we call the solution to this \(s\), then we can write
+                    both: \[s=a + ar + ar^2 + … + ar^{n-1}\] and \[rs=ar + ar^2 + ar^3 + … + ar^n\] If you then take \(s
+                    - rs\), which is \(s(1-r)\), you get: \[s(1-r)=a(1 - r^n)\] or \[s={a(1-r^n)\over {1 - r}}\] With
+                    \(n\) approaching infinity and \(r\) having an absolute value less than \(1\), this ends up showing
+                    that: \[\sum_{n=1}^{\infty} ar^{n-1}={a\over {1-4}}, if |r|$<$1\] or \[\sum_{n=0}^{\infty}
+                    ar^{n}={a\over {1-4}}, if |r|$<$1\] </p>
 
-            <h3>Power Series</h3>
-            <p></p>
+                    <h3>Power Series</h3>
+                    <p></p>
 
-            <h3>Taylor and Maclaurin Series</h3>
-            <p></p>
+                    <h3>Taylor and Maclaurin Series</h3>
+                    <p></p>
 
         </section>
 
