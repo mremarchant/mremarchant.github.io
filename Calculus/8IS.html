@@ -153,7 +153,20 @@
         <section>
             <h2>Convergence and Divergence</h2>
             <h3>Defining Convergence</h3>
-            <p></p>
+            <p>Unfortunately, a sequence converging to zero does not guarantee that the equivalent series will sum to
+                some calculatable value. Take \(\{{1\over n}\}_{n=1}^{\infty}\), this sequence converges to 0 since
+                \(\lim_{n\to \infty}{1\over n}=0\) but what about the harmonic series \(\sum_{n=1}^{\infty}{1\over n}\)?
+                It always helps to start considering partial sums:
+                \[\sum_{n=1}^{2}{1\over n} = {1\over 1} + {1\over 2} = {3\over 2}\]
+                \[\sum_{n=1}^{3}{1\over n} = {1\over 1} + {1\over 2} + {1\over 3} = {11\over 6}\]
+                \[\sum_{n=1}^{4}{1\over n} = {1\over 1} + {1\over 2} + {1\over 3} + {1\over 4} = {25\over 12}\]
+                Not only is there no distinct pattern, the sums are increasing with no clear limit to that rate. With
+                the previous example of \(\sum_{n=1}^{\infty}{1\over n^2}\), each partial sum increased by a shrinking
+                amount (like how each new addition fits into a square getting shaded) but this one will have jumps that
+                overtake previous steps. For example, the partial sum \[\sum_{n=3}^{4}{1\over n} = {1\over 3} + {1\over
+                4} = {7\over 12}\] which is greater than the \({1\over 2}\) from the \(n=2\) sum. This series diverges
+                since it will keep growing until it reaches infinity, which nothing ever does!
+            </p>
 
             <h3>The nth-term Test</h3>
             <p></p>
@@ -182,7 +195,7 @@
 
             <h3>Taylor and Maclaurin Series</h3>
             <p></p>
-            
+
             <h3>Absolute and Conditional Convergence</h3>
             <p></p>
 
