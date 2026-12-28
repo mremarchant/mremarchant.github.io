@@ -154,8 +154,9 @@
             <h2>Convergence and Divergence</h2>
             <h3>Defining Convergence</h3>
             <p>Unfortunately, a sequence converging to zero does not guarantee that the equivalent series will sum to
-                some calculatable value. Take \(\{{1\over n}\}_{n=1}^{\infty}\), this sequence converges to 0 since
-                \(\lim_{n\to \infty}{1\over n}=0\) but what about the harmonic series \(\sum_{n=1}^{\infty}{1\over n}\)?
+                some calculatable value. Take \(\{{1\over n}\}_{n=1}^{\infty}\), this sequence converges to \(0\) since
+                \(\lim_{n\to \infty}{1\over n}=0\), but what about the harmonic series \(\sum_{n=1}^{\infty}{1\over
+                n}\)?
                 It always helps to start considering partial sums:
                 \[\sum_{n=1}^{2}{1\over n} = {1\over 1} + {1\over 2} = {3\over 2}\]
                 \[\sum_{n=1}^{3}{1\over n} = {1\over 1} + {1\over 2} + {1\over 3} = {11\over 6}\]
@@ -164,8 +165,22 @@
                 the previous example of \(\sum_{n=1}^{\infty}{1\over n^2}\), each partial sum increased by a shrinking
                 amount (like how each new addition fits into a square getting shaded) but this one will have jumps that
                 overtake previous steps. For example, the partial sum \[\sum_{n=3}^{4}{1\over n} = {1\over 3} + {1\over
-                4} = {7\over 12}\] which is greater than the \({1\over 2}\) from the \(n=2\) sum. This series diverges
+                4} = {7\over 12}\] is greater than the \({1\over 2}\) from the \(n=2\) sum. This series diverges
                 since it will keep growing until it reaches infinity, which nothing ever does!
+            </p>
+            <p>This raises the question about what it means for a series to converge rather than a sequence. For
+                sequences, it was as straightforward as using limits to check what happens as the index of the values
+                rockets towards infinity. For a series, you aren’t checking the individual terms. Instead you are
+                checking the sequence of partial sums that make up the infinite series. For things like the geometric
+                series that has a clear formula for its partial sums, this is fantastic news! But for things like the
+                harmonic series, we will need to turn to other logical tests<label for="sn-tests"
+                    class="margin-toggle sidenote-number"></label>
+                <input type="checkbox" id="sn-tests" class="margin-toggle">
+                <span class="sidenote">You could also use strategies like adding or subtracting terms from a sequence to
+                    better see a pattern (since that is minor compared to infinity) but that would change the value the
+                    series actually converges to (if it converges), or try rendexing to see a better pattern.</span> to
+                prove if the series converges or
+                diverges.
             </p>
 
             <h3>The nth-term Test</h3>
