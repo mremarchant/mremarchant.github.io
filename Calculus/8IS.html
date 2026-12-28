@@ -207,8 +207,28 @@
                 the series by integrating across all of the terms. This will leave us with the improper integral
                 \(\int_{k}^{\infty}f(n)\; dn\) (where \(k\) is wherever the series starts) and our evaluation of the
                 integral will be our resolution to the series as well! If the improper integral diverges, the series
-                diverges. If the improper integral converges, the series does as well <em> albeit not to the same value!
-                    <em></em></p>
+                diverges. If the improper integral converges<label for="sn-int"
+                    class="margin-toggle sidenote-number"></label>
+                <input type="checkbox" id="sn-int" class="margin-toggle">
+                <span class="sidenote">You don't need to solve the improper integral for a specific value to prove this;
+                    for example you could use the fact that the discrete values for \(n\) could act as an RRAM and thus
+                    all lie under the bounds of the curve.</span>, the series does as well <em> albeit not to the same
+                    value!
+                    <em></em>
+            </p>
+            <p>The Integral Test is a great way to work with the <em>p</em>-series: \(\sum_{n=1}^{\infty}{1\over x^p}\).
+                We already saw the case of the harmonic series when \(p=1\), but what about other values of \(p\)? If
+                \(p\gt 1\), then you can evaluate \(int_{1}^{\infty} {1\over x^p}\; dx\) using the reverse power rule to
+                be left with \(\lim_{b\to \infty} \left[ {x^{-p+1} \over -p+1} \right]_{1}^{b}\) which evaluates to
+                \({1\over p-1}\) and thus the series converges (to something we did not solve for here).
+            </p>
+            <p>If \(p\lt 0\), the <em>n</em>th-term Test quickly shows it diverges, but that still leaves the span of
+                \(0\lt p \lt 1). For that, we can just revisit the solved integral from the previous test! We had
+                \(\lim_{b\to \infty} \left[ {x^{-p+1} \over -p+1} \right]_{1}^{b}\) which can be cleaned up to \({1\over
+                1-p}\lim_{b\to \infty} ({1\over b^{p-1} - 1)\). Since \(0\lt p \lt 1), this becomes \({1\over
+                1-p}\lim_{b\to \infty} (b^{1-p} - 1)\) which diverges to infinity. So the <em>p</em>-series only
+                converges if \(p\gt 1\)!
+            </p>
 
             <h3>The Comparison Test</h3>
             <p></p>
