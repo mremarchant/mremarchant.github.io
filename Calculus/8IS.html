@@ -233,7 +233,26 @@
             <p></p>
 
             <h3>The Alternating Series Test</h3>
-            <p></p>
+            <p>The Integral Test does a great job of setting an upper bound on the values in a sequence, but that only
+                works in Quadrant I. If a series includes a term like \(-1^n\) you will need a different approach to
+                account for the negative<label for="sn-sig" class="margin-toggle sidenote-number"></label>
+                <input type="checkbox" id="sn-sig" class="margin-toggle">
+                <span class="sidenote">Specifically differently signed values since an all-negative sequence can
+                    be worked with by factoring out a \(-1\).</span> values. For example, consider
+                \(\sum_{n=1}^{\infty}{(-1)^{n+1}\over n}\) which is the alternating harmonic series. Unlike the
+                all-positive version of the series where the partial sums overtook the upper bounds, the negative values
+                keep the increase tempered as the sequence increases and seem to imply convergence. To prove this, you
+                can use The Alternating Series Test! This involves checking for three intuitive aspects: all terms of
+                the sequence are positive if you drop the alternating signs<label for="sn-alt"
+                    class="margin-toggle sidenote-number"></label>
+                <input type="checkbox" id="sn-alt" class="margin-toggle">
+                <span class="sidenote">For example a sequence like \(a_1 - a_2 + a_3 - a_4 + a_5 - ...\) would use terms
+                    like \(a_2\) and \(a_4\) without examping the negative sign with them.</span>, these terms are
+                non-increasing,
+                and the <em>n</em>th Term Test still holds for the non-alternating version of the terms. In short, if
+                you neglect the alternating sign and things trend towards zero, the series converges! Note that while
+                this test can prove convergence, not passing the test does not imply divergence!
+            </p>
 
             <h3>The Ratio Test</h3>
             <p></p>
