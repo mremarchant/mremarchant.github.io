@@ -286,6 +286,41 @@
             </figure>
 
             <h2>Cybersecurity</h2>
+            <h3>Public Key Encryption</h3>
+            <p>The internet relies on radical transparency to function. Every packet sent is exclusively ones and zeros
+                which means that there is no way to discern the contents of a message from the address of its
+                destination or any of the other metadata; it would be like sending letters with no envelopes or boxes.
+                This would be fine for a lot of what goes on online, especially since most of the World Wide Web is
+                intended to be public facing, but this is devastating for any communication that requires privacy. To
+                keep messages secure, packets are encrypted since they can not be concealed. This means that the
+                contents of the packet are mathematically scrambled up in a way where only the intended receiver can
+                decrypt the contents inside. So even if numerous routers of unknown intent might see a message, they
+                could not discern the information being sent. </p>
+            <p>Modern protocols like HTTPS use public key encryption to accomplish this. This is an asymmetric technique
+                where the receiver of a message sets up the system. A website will broadcast its public key to any
+                parties interested in sending them confidential information. The senders use the public key, which is
+                really just a mathematical formula, to scramble the message and then send that safely messy message on
+                its way. The receiver can then use their confidential private key to decrypt the message and uncover the
+                information they were intended to see.</p>
+
+            <h3>Digital Attacks</h3>
+            <p>Encryption is necessary because there are bad actors on the internet that might try to access private
+                information or utilize computational resources that do not belong to them. These villains can do so by
+                taking advantage of the open infrastructure of the internet, for example they could maliciously include
+                their own rogue access points as part of a packet’s path, especially if they were to install them in
+                popular public access points like coffee shops or libraries. Public key encryption helps deal with this
+                problem, but not everyone is mindful of checking for the S in HTTPS even with browser warnings. Instead,
+                most modern attacks involve infecting target devices with malware, malicious software like viruses and
+                keyloggers that track sensitive information and reroute resources.</p>
+
+            <h3>The Weakest Link</h3>
+            <p>With automated security systems and encryption built in to most devices and protocols, how does malware
+                even get onto a device? Usually through manipulating the human beings that use them! Hackers can use
+                phishing and social engineering to manipulate people to give them unauthorized access to a device or
+                network so they can plant their malware behind a firewall. Or maybe the hacker just guessed the right
+                password to log in! Many people reuse their passwords on sites with less than ideal security, so if a
+                brute force bot stumbles upon the right combination of characters, they might be able to access
+                someone’s accounts across the web!</p>
             <figure class="iframe-wrapper">
                 <iframe
                     src="https://docs.google.com/presentation/d/e/2PACX-1vSqVtKaen2b72S2h5XruKZZ-8dbb8jDFncU_x7npziTV4hi9xtqkAo0iP_kdQARdoMeYiP2EvSRzDt4/pubembed?start=false&loop=false&delayms=3000"
