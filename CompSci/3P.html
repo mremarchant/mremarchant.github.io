@@ -118,7 +118,7 @@
             <p>Programming languages use variables as placeholders for values and other information that might be used
                 throughout the code. For example a game might keep track of your score and health, so variables for both
                 would need to be created. In JavaScript, that might look like:</p>
-<pre><code>var health = 100
+            <pre><code>var health = 100
 var score = 0
 var title
             </code></pre>
@@ -126,6 +126,22 @@ var title
                 <em>title</em> is left only declared so it can be used for something else in the code. Not all languages
                 make you preemptively declare variables in this manner. Python, for example, skips the <em>var</em>
                 whereas other languages might make you specifically say what data type the variable is meant to store.
+            </p>
+            <p>Using <em>var</em> builds the new variable so you don’t need to use that command again for the same named
+                variable in your code, instead you can do things like this:</p>
+            <pre><code>var x = 1
+console.log(x)
+x = x + 1
+console.log(x)
+x = x + 3
+console.log(x)
+console.log(x + 1)
+console.log(x)
+console.log(“x”)
+</code></pre>
+            <p>You should be able to predict what each of those <em>console.log</em> statements will print, and you can
+                always just open up the developer tools in your browser to run the code and see if you are correct!
+
             </p>
             <figure class="iframe-wrapper">
                 <iframe
