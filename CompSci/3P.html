@@ -118,9 +118,9 @@
             <p>Programming languages use variables as placeholders for values and other information that might be used
                 throughout the code. For example a game might keep track of your score and health, so variables for both
                 would need to be created. In JavaScript, that might look like:</p>
-            <pre><code>var health = 100
-var score = 0
-var title
+            <pre><code>var health = 100;
+var score = 0;
+var title;
             </code></pre>
             <p>This code creates three variables and initializes two of them to starting values. The third,
                 <em>title</em> is left only declared so it can be used for something else in the code. Not all languages
@@ -129,20 +129,30 @@ var title
             </p>
             <p>Using <em>var</em> builds the new variable so you don’t need to use that command again for the same named
                 variable in your code, instead you can do things like this:</p>
-            <pre><code>var x = 1
-console.log(x)
-x = x + 1
-console.log(x)
-x = x + 3
-console.log(x)
-console.log(x + 1)
-console.log(x)
-console.log("x")
+            <pre><code>var x = 1;
+console.log(x);
+x = x + 1;
+console.log(x);
+x = x + 3;
+console.log(x);
+console.log(x + 1);
+console.log(x);
+console.log("x");
 </code></pre>
             <p>You should be able to predict what each of those <em>console.log</em> statements will print, and you can
-                always just open up the developer tools in your browser to run the code and see if you are correct!
+                always just open up the developer tools in your browser to run the code and see if you are correct!</p>
 
-            </p>
+            <h3>Working with Strings</h3>
+            <p>You aren’t limited to numbers in variables, you can also store strings as well! However you need to be
+                mindful that this means you run the risk of mixing incompatible data types when you do math with the
+                variables all together. Consider the following:</p>
+            <pre><code>var name = “Friend”;
+var score = 42;
+var multiplier = 3;
+console.log("Congratulations "  + name + "! You scored "  + score*multiplier + "  points!");
+</code><pre>
+<p>Notice the use of plus signs to concatenate the strings together, and the inclusion of spaces in the quotes to ensure proper spacing in the output.
+</p>
             <figure class="iframe-wrapper">
                 <iframe
                     src="https://docs.google.com/presentation/d/e/2PACX-1vRPQ22UGngyAPGATPDEwPqWNiV-3HNjkCfFJHV2FE-iqMY5hYOTz4Z8grBi-utNDhsjXXNhXr8cxqWI/pubembed?start=false&loop=false&delayms=3000"
