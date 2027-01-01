@@ -151,8 +151,9 @@ var score = 42;
 var multiplier = 3;
 console.log("Congratulations "  + name + "! You scored "  + score*multiplier + "  points!");
 </code></pre>
-<p>Notice the use of plus signs to concatenate the strings together, and the inclusion of spaces in the quotes to ensure proper spacing in the output.
-</p>
+            <p>Notice the use of plus signs to concatenate the strings together, and the inclusion of spaces in the
+                quotes to ensure proper spacing in the output.
+            </p>
             <figure class="iframe-wrapper">
                 <iframe
                     src="https://docs.google.com/presentation/d/e/2PACX-1vRPQ22UGngyAPGATPDEwPqWNiV-3HNjkCfFJHV2FE-iqMY5hYOTz4Z8grBi-utNDhsjXXNhXr8cxqWI/pubembed?start=false&loop=false&delayms=3000"
@@ -161,6 +162,26 @@ console.log("Congratulations "  + name + "! You scored "  + score*multiplier + "
             </figure>
 
             <h2>Booleans and Conditionals</h2>
+            <h3>True and False</h3>
+            <p>A lot of programming relies on selection, where different lines of the code will execute depending on
+                what inputs have been sent through it. For example a program might need to check a user’s age or
+                shopping programs might need to check an order to see if any coupons apply. To do this, you will need to
+                use Boolean variables, a type of data that can only be one of two possible values: <em>true</em> and
+                <em>false</em>.
+            </p>
+            <p>While you can initialize variable with bools directly like this:</p>
+            <pre><code>
+var check = true;
+var somethingElse = false;</code></pre>
+            <p>it is much more common to have them appear as the solution to a mathematical statement that uses
+                operations like greater than, less than, or equal to. For example, you might have:</p>
+            <pre><code>
+var canVote = age >= 18;
+var logIn = password == “correcthorsebatterystaple”;</code></pre>
+            <p>assuming <em>age</em> and <em>password</em> were user inputs. Since the single equal sign = has already
+                been used up as the assignment operator, you have to use == or === in JavaScript to check if things are
+                equal.
+            </p>
             <figure class="iframe-wrapper">
                 <iframe
                     src="https://docs.google.com/presentation/d/e/2PACX-1vRrh5TadjpF2qaevctS2Vecr_QUxDLubcCx5KRl2BCvAPbeq9c2g8pTC5DxJmfB2oSpRNZoObjUSoC5/pubembed?start=false&loop=false&delayms=3000"
