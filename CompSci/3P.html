@@ -146,7 +146,7 @@ console.log("x");
             <p>You aren’t limited to numbers in variables, you can also store strings as well! However you need to be
                 mindful that this means you run the risk of mixing incompatible data types when you do math with the
                 variables all together. Consider the following:</p>
-            <pre><code>var name = “Friend”;
+            <pre><code>var name = "Friend";
 var score = 42;
 var multiplier = 3;
 console.log("Congratulations "  + name + "! You scored "  + score*multiplier + "  points!");
@@ -177,11 +177,21 @@ var somethingElse = false;</code></pre>
                 operations like greater than, less than, or equal to. For example, you might have:</p>
             <pre><code>
 var canVote = age >= 18;
-var logIn = password == “correcthorsebatterystaple”;</code></pre>
+var logIn = password == "correcthorsebatterystaple";</code></pre>
             <p>assuming <em>age</em> and <em>password</em> were user inputs. Since the single equal sign = has already
                 been used up as the assignment operator, you have to use == or === in JavaScript to check if things are
                 equal.
             </p>
+            <p>Boolean’s full potential comes from how they work in conditional statements. A conditional in JavaScript can look like this:</p><pre><code>
+var a = 10;
+var b = 100;
+if (a > b){
+	console.log("a is greater!");}
+else{
+	console.log("b is greater!");}</code></pre>
+
+<p>The if-statement relies on a bool inside of the parenthesis; if it reads as <em>true</em> </em > the code in the curly brackets will run, and if it is <em>false</em> it will skip over that section.
+</p>
             <figure class="iframe-wrapper">
                 <iframe
                     src="https://docs.google.com/presentation/d/e/2PACX-1vRrh5TadjpF2qaevctS2Vecr_QUxDLubcCx5KRl2BCvAPbeq9c2g8pTC5DxJmfB2oSpRNZoObjUSoC5/pubembed?start=false&loop=false&delayms=3000"
