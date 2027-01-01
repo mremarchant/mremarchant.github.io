@@ -123,11 +123,13 @@ var score = 0;
 var title;
             </code></pre>
             <p>This code creates three variables and initializes two of them to starting values. The third,
-                <em>title</em> is left only declared so it can be used for something else in the code. Not all languages
+                <code>title</code> is left only declared so it can be used for something else in the code. Not all
+                languages
                 make you preemptively declare variables in this manner. Python, for example, skips the <em>var</em>
                 whereas other languages might make you specifically say what data type the variable is meant to store.
             </p>
-            <p>Using <em>var</em> builds the new variable so you don’t need to use that command again for the same named
+            <p>Using <code>var</code> builds the new variable so you don’t need to use that command again for the same
+                named
                 variable in your code, instead you can do things like this:</p>
             <pre><code>var x = 1;
 console.log(x);
@@ -139,7 +141,8 @@ console.log(x + 1);
 console.log(x);
 console.log("x");
 </code></pre>
-            <p>You should be able to predict what each of those <em>console.log</em> statements will print, and you can
+            <p>You should be able to predict what each of those <code>console.log</code> statements will print, and you
+                can
                 always just open up the developer tools in your browser to run the code and see if you are correct!</p>
 
             <h3>Working with Strings</h3>
@@ -166,8 +169,8 @@ console.log("Congratulations "  + name + "! You scored "  + score*multiplier + "
             <p>A lot of programming relies on selection, where different lines of the code will execute depending on
                 what inputs have been sent through it. For example a program might need to check a user’s age or
                 shopping programs might need to check an order to see if any coupons apply. To do this, you will need to
-                use Boolean variables, a type of data that can only be one of two possible values: <em>true</em> and
-                <em>false</em>.
+                use Boolean variables, a type of data that can only be one of two possible values: <code>true</code> and
+                <code>false</code>.
             </p>
             <p>While you can initialize variable with bools directly like this:</p>
             <pre><code>
@@ -178,11 +181,14 @@ var somethingElse = false;</code></pre>
             <pre><code>
 var canVote = age >= 18;
 var logIn = password == "correcthorsebatterystaple";</code></pre>
-            <p>assuming <em>age</em> and <em>password</em> were user inputs. Since the single equal sign = has already
+            <p>assuming <code>age</code> and <code>password</code> were user inputs. Since the single equal sign = has
+                already
                 been used up as the assignment operator, you have to use == or === in JavaScript to check if things are
                 equal.
             </p>
-            <p>Boolean’s full potential comes from how they work in conditional statements. A conditional in JavaScript can look like this:</p><pre><code>
+            <p>Boolean’s full potential comes from how they work in conditional statements. A conditional in JavaScript
+                can look like this:</p>
+            <pre><code>
 var a = 10;
 var b = 100;
 if (a > b){
@@ -190,8 +196,36 @@ if (a > b){
 else{
 	console.log("b is greater!");}</code></pre>
 
-<p>The if-statement relies on a bool inside of the parenthesis; if it reads as <em>true</em> </em > the code in the curly brackets will run, and if it is <em>false</em> it will skip over that section.
-</p>
+            <p>The if-statement relies on a bool inside of the parenthesis; if it reads as <code>true</code> </em> the
+                code
+                in the curly brackets will run, and if it is <code>false</code> it will skip over that section.</p>
+
+            <h3>Logic Gates</h3>
+            <p>Most contexts will usually require a combination of Boolean variables, like checking someone’s age and
+                citizenship to see if they can run for office or having a parent present or being a certain age to see
+                an R-rated movie. Or with some problems, it is easier to search for cases when a criteria is not met. We
+                can accomplish this with logic gates, operators that work on <code>true</code>s and <code>false</code>s
+                like how plusses and minusses work for numbers. The three gates are <code>AND</code>, <code>OR</code>,
+                and <code>NOT</code> and their function matches up with their grammatical usage. In JavaScript, you
+                would see something like:</p>
+            <pre><code>
+if (age >= 35 && isNaturalBorn){
+	console.log("You can run for President!");}
+else{
+	console.log("Maybe run for Mayor or Governor!");}
+
+if (age >= 17 || adultPresent){
+	console.log("You can see an R-rated movie!"):}
+else{
+	console.log("No R-rated movies yet!");}</code></pre>
+
+            <p>When building things up from scratch with gates, like a halfadder or Tetris, you will probably abstract
+                up to compound gates to save some time. It can help to know how to construct a <code>NAND</code> and
+                <code>XOR</code> gate!
+
+
+
+            </p>
             <figure class="iframe-wrapper">
                 <iframe
                     src="https://docs.google.com/presentation/d/e/2PACX-1vRrh5TadjpF2qaevctS2Vecr_QUxDLubcCx5KRl2BCvAPbeq9c2g8pTC5DxJmfB2oSpRNZoObjUSoC5/pubembed?start=false&loop=false&delayms=3000"
